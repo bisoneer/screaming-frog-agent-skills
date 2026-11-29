@@ -1,0 +1,84 @@
+{
+  "about": "Every external source the skills cite. Skills cite with [S:<id>]. tools/check_sources.py fills last_updated, fingerprint, final_url and checked_on.",
+  "sources": [
+    {
+      "id": "sf-guide-general",
+      "publisher": "Screaming Frog",
+      "title": "SEO Spider user guide: general (installation, licence, CLI)",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/user-guide/general/",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "screaming-frog"
+      ],
+      "auto_check": false,
+      "note": "Returns 403 to plain fetches; read in a browser."
+    },
+    {
+      "id": "sf-guide-tabs",
+      "publisher": "Screaming Frog",
+      "title": "SEO Spider user guide: tabs and columns",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/user-guide/tabs/",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "screaming-frog"
+      ],
+      "auto_check": false,
+      "note": "Returns 403 to plain fetches; read in a browser."
+    },
+    {
+      "id": "sf-guide-config",
+      "publisher": "Screaming Frog",
+      "title": "SEO Spider user guide: configuration (includes MCP Server)",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/user-guide/configuration/",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "screaming-frog",
+        "mcp"
+      ],
+      "auto_check": false,
+      "note": "Returns 403 to plain fetches; read in a browser."
+    },
+    {
+      "id": "sf-release-history",
+      "publisher": "Screaming Frog",
+      "title": "SEO Spider release history",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/release-history/",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "screaming-frog"
+      ],
+      "auto_check": false,
+      "note": "Returns 403 to plain fetches; read in a browser. Check first on every review: a new major version means re-read the other sf- sources."
+    },
+    {
+      "id": "sf-issues",
+      "publisher": "Screaming Frog",
+      "title": "SEO Spider issues, warnings and opportunities",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/issues/",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "screaming-frog"
+      ],
+      "auto_check": false,
+      "note": "Returns 403 to plain fetches; read in a browser."
+    },
+    {
+      "id": "sf-v25",
+      "publisher": "Screaming Frog",
+      "title": "Screaming Frog SEO Spider Update: Version 25.0",
+      "url": "https://www.screamingfrog.co.uk/blog/seo-spider-25/",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "screaming-frog"
+      ],
+      "auto_check": false,
+      "note": "Returns 403 to plain fetches; read in a browser."
+    }
+  ]
+}
