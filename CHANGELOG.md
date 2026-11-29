@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.0 - 2026-11-28
+- Repo and plugin renamed from `screaming-frog` to `screaming-frog-agent-skills`, so the name cannot be mistaken for the vendor's own. GitHub redirects the old URLs; reinstall the plugin under the new name. The skill is still named `screaming-frog`.
+
 ## 0.3.0 - 2026-11-28
 - Repo and plugin renamed from `aeo-seo-screaming-frog` to `screaming-frog`. GitHub redirects the old URL; reinstall the plugin under the new name.
 - README states the skill is unofficial and not made by the vendor.
