@@ -1,14 +1,13 @@
 ---
 name: screaming-frog
 description: "Use when crawling a site with Screaming Frog SEO Spider."
-version: 0.1.0
-author: Justin Brock (jbrck)
 license: MIT
-platforms: [linux, macos, windows]
+compatibility: Screaming Frog SEO Spider installed (a licence unlocks configs, saved crawls, and MCP); Python 3 (standard library).
 metadata:
-  hermes:
-    tags: [seo, screaming-frog, crawler, technical-seo, cli, mcp]
-    related_skills: [technical-audit, site-structure, structured-data, search-program]
+  author: Justin Brock (jbrck)
+  version: 0.2.0
+  tags: seo, screaming-frog, crawler, technical-seo, cli, mcp
+  related_skills: technical-audit, site-structure, structured-data, search-program
 ---
 
 # Screaming Frog SEO Spider
@@ -31,7 +30,7 @@ Don't use for: deciding what to fix first (`technical-audit`, `search-program`),
 - Anything without a CLI flag (excludes, JavaScript rendering, crawl speed) comes from a saved configuration file passed with `--config` [S:sf-guide-general]. Since version 25.0 configuration files are JSON, and the old format still loads [S:sf-v25].
 
 ## How to Run
-Set `S=<skill_dir>/scripts` from `skill_view`; run from the engagement folder with `terminal`.
+Set `S` to this skill's `scripts` folder and run these from the engagement folder in a shell.
 
 | Command | Does |
 |---|---|
@@ -52,7 +51,7 @@ Set `S=<skill_dir>/scripts` from `skill_view`; run from the engagement folder wi
 6. **Compare.** After fixes or a migration, compare two database crawls with `--crawl-comparison "<id>" "<id>"`, or the last two crawls in a project with `--project-crawl-comparison "true"` [S:sf-guide-general].
 
 ## MCP server (optional)
-Version 24.0 added an SEO Spider MCP server [S:sf-release-history]. It needs a paid licence and database storage mode, and runs in two modes: STDIO, where the client launches the Spider headless, or Streamable HTTP, where the UI is open and serves a local URL (Screaming Frog's LM Studio example uses `http://localhost:11435/mcp`) [S:sf-guide-config]. Tools include `sf_crawl`, `sf_crawl_progress`, `sf_generate_report`, `sf_generate_bulk_export`, `sf_url_info`, and `sf_set_config_spider`. Optional Node.js tools, off by default, let the model run scripts and install npm packages, and a file tool overwrites files without warning; Screaming Frog says no one but the licensed user may access the server [S:sf-guide-config]. Leave the Node.js tools off. Add it to Hermes only with the user's approval, with `trust: untrusted` so every write-capable tool asks first. Use the CLI for repeatable audits and the MCP server for interactive digging.
+Version 24.0 added an SEO Spider MCP server [S:sf-release-history]. It needs a paid licence and database storage mode, and runs in two modes: STDIO, where the client launches the Spider headless, or Streamable HTTP, where the UI is open and serves a local URL (Screaming Frog's LM Studio example uses `http://localhost:11435/mcp`) [S:sf-guide-config]. Tools include `sf_crawl`, `sf_crawl_progress`, `sf_generate_report`, `sf_generate_bulk_export`, `sf_url_info`, and `sf_set_config_spider`. Optional Node.js tools, off by default, let the model run scripts and install npm packages, and a file tool overwrites files without warning; Screaming Frog says no one but the licensed user may access the server [S:sf-guide-config]. Leave the Node.js tools off. Connect it only with the user's approval, and have the agent ask before every tool call that writes. Use the CLI for repeatable audits and the MCP server for interactive digging.
 
 ## Pitfalls
 - Exports land in the current directory unless `--output-folder` is set, and `--timestamped-output` gives each run its own folder [S:sf-guide-general]. `sf_cli.py` sets both so runs never mix.
@@ -60,10 +59,10 @@ Version 24.0 added an SEO Spider MCP server [S:sf-release-history]. It needs a p
 - Crawl Depth counts redirects as a level. `Indexability Status` gives the reason a URL is Non-Indexable, such as canonicalised [S:sf-guide-tabs].
 - Link Score is Screaming Frog's internal-link metric, not a Google metric [S:sf-guide-tabs].
 - Export column names can shift between versions. `sf_triage.py` lists what it could not find in `missing_columns` and skips those checks instead of guessing.
-- Screaming Frog's site returns 403 to plain fetches. Read its documentation in `browser_exec` when you check sources.
+- Screaming Frog's site returns 403 to plain fetches. Read its documentation in a real browser when you check sources.
 
 ## Verification
-- `terminal(command="cd $S && pytest -q")` passes.
+- `cd $S && pytest -q` passes.
 - `html_urls` in the triage JSON is close to the HTML count in the crawl, and every priority URL with a problem appears under `priority_hits`.
 
 ## Sources
