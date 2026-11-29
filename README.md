@@ -1,6 +1,6 @@
-# aeo-seo-screaming-frog
+# screaming-frog
 
-An agent skill (`SKILL.md`) for Screaming Frog SEO Spider, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `screaming-frog` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Screaming Frog SEO Spider data into files the aeo-seo skills read. It works on its own too. Every claim about how Screaming Frog SEO Spider behaves cites Screaming Frog SEO Spider's own documentation, and a checker flags when those pages change.
+An unofficial agent skill (`SKILL.md`) for Screaming Frog SEO Spider, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `screaming-frog` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Screaming Frog SEO Spider data into files the aeo-seo skills read. It works on its own too. Every claim about how Screaming Frog SEO Spider behaves cites Screaming Frog SEO Spider's own documentation, and a checker flags when those pages change.
 
 ## Skill
 
@@ -20,28 +20,28 @@ Claude Code, from the `aeo-seo` marketplace:
 
 ```
 /plugin marketplace add jbrck/aeo-seo
-/plugin install aeo-seo-screaming-frog@aeo-seo
+/plugin install screaming-frog@aeo-seo
 ```
 
 Hermes Agent:
 
 ```bash
-hermes plugins install jbrck/aeo-seo-screaming-frog --no-enable
-hermes plugins enable aeo-seo-screaming-frog
+hermes plugins install jbrck/screaming-frog --no-enable
+hermes plugins enable screaming-frog
 ```
 
-Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/aeo-seo-screaming-frog` to load it locally.
+Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/screaming-frog` to load it locally.
 
-Plugin loaders may prefix skill names with the plugin name (for example `aeo-seo-screaming-frog:screaming-frog`). Cross-references in `related_skills` use the bare skill name.
+Plugin loaders may prefix skill names with the plugin name (for example `screaming-frog:screaming-frog`). Cross-references in `related_skills` use the bare skill name.
 
 ### As plain skills
 
 For any agent that reads `SKILL.md` folders. Symlinks keep the skills current with `git pull`:
 
 ```bash
-git clone https://github.com/jbrck/aeo-seo-screaming-frog.git ~/aeo-seo-screaming-frog
+git clone https://github.com/jbrck/screaming-frog.git ~/screaming-frog
 mkdir -p ~/.agents/skills
-ln -s ~/aeo-seo-screaming-frog/skills/* ~/.agents/skills/
+ln -s ~/screaming-frog/skills/* ~/.agents/skills/
 ```
 
 | Agent | Skills folder |
@@ -49,7 +49,7 @@ ln -s ~/aeo-seo-screaming-frog/skills/* ~/.agents/skills/
 | Codex | `~/.agents/skills/` |
 | Cursor | `~/.agents/skills/`, `~/.cursor/skills/`, or `~/.claude/skills/` |
 | Claude Code | `~/.claude/skills/` |
-| Hermes Agent | add `~/aeo-seo-screaming-frog/skills` to `skills.external_dirs` |
+| Hermes Agent | add `~/screaming-frog/skills` to `skills.external_dirs` |
 | Anything else | whatever folder it reads skills from, or point it at `skills/` |
 
 ## Keeping it current

@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "aeo-seo-screaming-frog",
-  "version": "0.2.0",
+  "name": "screaming-frog",
+  "version": "0.3.0",
   "description": "Screaming Frog SEO Spider skill for AI agents: headless crawls and crawl triage. Tool skill for aeo-seo.",
   "author": {
     "name": "Justin Brock",
     "url": "https://github.com/jbrck"
   },
-  "homepage": "https://github.com/jbrck/aeo-seo-screaming-frog",
-  "repository": "https://github.com/jbrck/aeo-seo-screaming-frog",
+  "homepage": "https://github.com/jbrck/screaming-frog",
+  "repository": "https://github.com/jbrck/screaming-frog",
   "license": "MIT",
   "keywords": [
     "seo",
