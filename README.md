@@ -8,7 +8,15 @@ An unofficial agent skill (`SKILL.md`) for Screaming Frog SEO Spider, for any AI
 |---|---|
 | `screaming-frog` | Crawling a site with Screaming Frog SEO Spider (CLI or MCP) and triaging the export |
 
-You need your own Screaming Frog SEO Spider account or licence. The script reads credentials from environment variables and never stores them. It is Python 3 standard library only, with offline tests next to it.
+The free version crawls up to 500 URLs; a licence removes that limit. The scripts never read or store the licence key, are Python 3 standard library only, and have offline tests next to them.
+
+## How these skills are built
+
+- Every claim about how a search engine, AI system, or vendor behaves cites the page it came from: `[S:<id>]` in the skill, resolved in `sources/registry.json` with the date the page was last checked.
+- `tools/check_sources.py` re-fetches every source and flags pages that changed or moved, so the skills are re-read when the documentation they rest on changes.
+- Facts about the tool come from the vendor's own documentation, summarized rather than copied.
+- The scripts are Python 3 standard library only and have offline tests next to them. They never read or store the licence key, which stays in Screaming Frog's own settings. CI runs the validator (`tools/validate_skills.py`) and the tests on every push.
+- The skill and scripts were written for this repository; see [NOTICE.md](NOTICE.md).
 
 ## Install
 
