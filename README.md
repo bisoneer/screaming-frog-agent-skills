@@ -6,7 +6,7 @@ An unofficial agent skill (`SKILL.md`) for Screaming Frog SEO Spider, for any AI
 
 | Skill | Use it when |
 |---|---|
-| `screaming-frog` | Crawling a site with Screaming Frog SEO Spider (CLI or MCP) and triaging the export |
+| [`screaming-frog`](skills/screaming-frog/SKILL.md) | Crawling a site with Screaming Frog SEO Spider (CLI or MCP) and triaging the export |
 
 The free version crawls up to 500 URLs; a licence removes that limit. The scripts never read or store the licence key, are Python 3 standard library only, and have offline tests next to them.
 
