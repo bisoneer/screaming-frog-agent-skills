@@ -1,16 +1,24 @@
 # screaming-frog-agent-skills
 
-An unofficial agent skill (`SKILL.md`) for Screaming Frog SEO Spider, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `screaming-frog` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Screaming Frog SEO Spider data into files the aeo-seo skills read. It works on its own too. Every claim about how Screaming Frog SEO Spider behaves cites Screaming Frog SEO Spider's own documentation, and a checker flags when those pages change.
+## What this does, in plain English
 
-## Skill
+Screaming Frog SEO Spider is a desktop program that visits every page of a website the way Google does and lists what it finds on each one: broken links, missing titles, redirects, pages hidden from search, and much more. Its exports are huge spreadsheets.
 
-| Skill | Use it when |
+This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Screaming Frog SEO Spider for you. It runs the crawl for you and turns those spreadsheets into a short list of the problems worth fixing, most important first. The free version of Screaming Frog checks up to 500 URLs (page addresses) per crawl. A paid licence removes that limit.
+
+It is an add-on for [aeo-seo](https://github.com/jbrck/aeo-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Screaming Frog SEO Spider.
+
+## What the skill does
+
+| Skill | What it does |
 |---|---|
-| [`screaming-frog`](skills/screaming-frog/SKILL.md) | Crawling a site with Screaming Frog SEO Spider (CLI or MCP) and triaging the export |
+| [`screaming-frog`](skills/screaming-frog/SKILL.md) | Runs Screaming Frog, a desktop program that visits every page of your website the way Google does, and turns its very large spreadsheet into a short list of real problems. |
 
-The free version crawls up to 500 URLs; a licence removes that limit. The scripts never read or store the licence key, are Python 3 standard library only, and have offline tests next to them.
+The skill's small programs (scripts) need only Python 3 and have their own tests. They never see your Screaming Frog licence key, which stays in Screaming Frog's own settings.
 
 ## How these skills are built
+
+In short: every fact about Google, AI companies, or a vendor links to the official page it came from, and the repo re-checks those pages so the skills get fixed when the facts change.
 
 - Every claim about how a search engine, AI system, or vendor behaves cites the page it came from: `[S:<id>]` in the skill, resolved in `sources/registry.json` with the date the page was last checked.
 - `tools/check_sources.py` re-fetches every source and flags pages that changed or moved, so the skills are re-read when the documentation they rest on changes.
@@ -19,6 +27,8 @@ The free version crawls up to 500 URLs; a licence removes that limit. The script
 - The skill and scripts were written for this repository; see [NOTICE.md](NOTICE.md).
 
 ## Install
+
+In short: one command adds it to Claude Code or Hermes Agent. For other AI assistants, copy or link the `skills` folder to wherever that assistant looks for skills.
 
 The skills follow the open [Agent Skills](https://agentskills.io/specification) format, one `skills/<name>/SKILL.md` folder each, and the repo root is an [Agent Plugins](https://agent-plugins.org/) 1.0.0 package (`plugin.json`), so any agent that reads either format can use them. Nothing here is tied to one agent.
 
@@ -62,6 +72,8 @@ ln -s ~/screaming-frog-agent-skills/skills/* ~/.agents/skills/
 
 ## Keeping it current
 
+In short: these commands re-check the official pages the skills rely on and run the tests. Run them before using the skills for client work.
+
 ```bash
 python3 tools/check_sources.py
 python3 tools/check_sources.py --update
@@ -72,6 +84,8 @@ pytest -q
 `check_sources.py` prints SAME, CHANGED, MOVED, NEW, ERROR, or MANUAL per source and exits 1 when anything needs a look. For each CHANGED source, re-read the page, fix what the skill no longer gets right, and note it in `CHANGELOG.md`.
 
 ## Development
+
+In short: for people changing the skills. These commands install the test tools and check every skill against the repo's rules.
 
 ```bash
 python3 -m pip install -r requirements-dev.txt

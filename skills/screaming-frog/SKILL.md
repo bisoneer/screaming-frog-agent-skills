@@ -5,12 +5,14 @@ license: MIT
 compatibility: Screaming Frog SEO Spider installed (a licence unlocks configs, saved crawls, and MCP); Python 3 (standard library).
 metadata:
   author: Justin Brock (jbrck)
-  version: 0.2.0
+  version: 0.2.1
   tags: seo, screaming-frog, crawler, technical-seo, cli, mcp
   related_skills: technical-audit, site-structure, structured-data, search-program
 ---
 
 # Screaming Frog SEO Spider
+
+**In plain terms:** Runs Screaming Frog, a desktop program that visits every page of your website the way Google does, and turns its very large spreadsheet into a short list of real problems.
 
 Runs the SEO Spider headless from the command line, exports CSVs, and triages the Internal tab into findings that `technical-audit` can prioritize. The only thing it does to the client site is crawl it; keep the crawl speed polite.
 
