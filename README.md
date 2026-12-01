@@ -16,15 +16,15 @@ It is an add-on for [ai-seo](https://github.com/jbrck/ai-seo), a collection of s
 
 The skill's small programs (scripts) need only Python 3 and have their own tests. They never see your Screaming Frog licence key, which stays in Screaming Frog's own settings.
 
-## How these skills are built
+## How I built these skills
 
-Every fact about Google, AI companies, or a vendor links to the official page it came from, and the repo re-checks those pages so the skills get fixed when the facts change.
+I link every fact about Google, the AI companies, or a vendor to the official page it came from. A script re-checks those pages, so I know when to fix a skill because the facts changed.
 
-- Every claim about how a search engine, AI system, or vendor behaves cites the page it came from: `[S:<id>]` in the skill, resolved in `sources/registry.json` with the date the page was last checked.
-- `tools/check_sources.py` re-fetches every source and flags pages that changed or moved, so the skills are re-read when the documentation they rest on changes.
-- Facts about the tool come from the vendor's own documentation, summarized rather than copied.
-- The scripts are Python 3 standard library only and have offline tests next to them. They never read or store the licence key, which stays in Screaming Frog's own settings. CI runs the validator (`tools/validate_skills.py`) and the tests on every push.
-- The skill and scripts were written for this repository; see [NOTICE.md](NOTICE.md).
+- Every claim about how a search engine, AI system, or vendor behaves cites its source as `[S:<id>]`. The file `sources/registry.json` lists each source with its address and the date I last checked it.
+- `tools/check_sources.py` re-fetches every source and flags pages that changed or moved, so I re-read the skills that rest on them.
+- I summarize facts about the tool from the vendor's own documentation and don't copy it.
+- The scripts use only Python 3's standard library and come with offline tests. They never read or store your licence key, which stays in Screaming Frog's own settings. CI runs the validator (`tools/validate_skills.py`) and the tests on every push.
+- I wrote the skill and scripts for this repository; see [NOTICE.md](NOTICE.md).
 
 ## Install
 
