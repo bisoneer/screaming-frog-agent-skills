@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "screaming-frog-agent-skills",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Screaming Frog SEO Spider skill for AI agents: headless crawls and crawl triage. Tool skill for aeo-seo.",
   "author": {
     "name": "Justin Brock",
