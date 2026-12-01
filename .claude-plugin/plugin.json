@@ -1,6 +1,6 @@
 {
   "name": "screaming-frog-agent-skills",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "description": "Screaming Frog SEO Spider skill for AI agents: headless crawls and crawl triage. Tool skill for ai-seo.",
   "author": {
     "name": "Justin Brock",

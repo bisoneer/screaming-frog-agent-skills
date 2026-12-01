@@ -1,7 +1,5 @@
 # screaming-frog-agent-skills
 
-## What this does, in plain English
-
 Screaming Frog SEO Spider is a desktop program that visits every page of a website the way Google does and lists what it finds on each one: broken links, missing titles, redirects, pages hidden from search, and much more. Its exports are huge spreadsheets.
 
 This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Screaming Frog SEO Spider for you. It runs the crawl for you and turns those spreadsheets into a short list of the problems worth fixing, most important first. The free version of Screaming Frog checks up to 500 URLs (page addresses) per crawl. A paid licence removes that limit.
