@@ -5,10 +5,10 @@
   "description": "Screaming Frog SEO Spider skill for AI agents: headless crawls and crawl triage. Tool skill for ai-seo.",
   "author": {
     "name": "Justin Brock",
-    "url": "https://github.com/jbrck"
+    "url": "https://github.com/bisoneer"
   },
-  "homepage": "https://github.com/jbrck/screaming-frog-agent-skills",
-  "repository": "https://github.com/jbrck/screaming-frog-agent-skills",
+  "homepage": "https://github.com/bisoneer/screaming-frog-agent-skills",
+  "repository": "https://github.com/bisoneer/screaming-frog-agent-skills",
   "license": "MIT",
   "keywords": [
     "seo",

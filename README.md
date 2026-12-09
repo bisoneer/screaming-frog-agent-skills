@@ -4,7 +4,7 @@ Screaming Frog SEO Spider is a desktop program that visits every page of a websi
 
 This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Screaming Frog SEO Spider for you. It runs the crawl for you and turns those spreadsheets into a short list of the problems worth fixing, most important first. The free version of Screaming Frog checks up to 500 URLs (page addresses) per crawl. A paid licence removes that limit.
 
-It is an add-on for [ai-seo](https://github.com/jbrck/ai-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Screaming Frog SEO Spider.
+It is an add-on for [ai-seo](https://github.com/bisoneer/ai-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Screaming Frog SEO Spider.
 
 ## What the skill does
 
@@ -35,14 +35,14 @@ The skills follow the open [Agent Skills](https://agentskills.io/specification) 
 Claude Code, from the `ai-seo` marketplace:
 
 ```
-/plugin marketplace add jbrck/ai-seo
+/plugin marketplace add bisoneer/ai-seo
 /plugin install screaming-frog-agent-skills@ai-seo
 ```
 
 Hermes Agent:
 
 ```bash
-hermes plugins install jbrck/screaming-frog-agent-skills --no-enable
+hermes plugins install bisoneer/screaming-frog-agent-skills --no-enable
 hermes plugins enable screaming-frog-agent-skills
 ```
 
@@ -55,7 +55,7 @@ Plugin loaders may prefix skill names with the plugin name (for example `screami
 For any agent that reads `SKILL.md` folders. Symlinks keep the skills current with `git pull`:
 
 ```bash
-git clone https://github.com/jbrck/screaming-frog-agent-skills.git ~/screaming-frog-agent-skills
+git clone https://github.com/bisoneer/screaming-frog-agent-skills.git ~/screaming-frog-agent-skills
 mkdir -p ~/.agents/skills
 ln -s ~/screaming-frog-agent-skills/skills/* ~/.agents/skills/
 ```
