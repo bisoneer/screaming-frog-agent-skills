@@ -4,7 +4,7 @@ description: "Use when crawling a site with Screaming Frog SEO Spider."
 license: MIT
 compatibility: Screaming Frog SEO Spider installed (a licence unlocks configs, saved crawls, and MCP); Python 3 (standard library).
 metadata:
-  author: Justin Brock (jbrck)
+  author: bisoneer
   version: 0.2.1
   tags: seo, screaming-frog, crawler, technical-seo, cli, mcp
   related_skills: technical-audit, site-structure, structured-data, search-program
